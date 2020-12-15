@@ -2,6 +2,6 @@ Let's represent an integer in a linked list format by having each node represent
 
 For example, the following list:
 
-1 -> 2 -> 3 -> 4 -> 5
+<code>1 -> 2 -> 3 -> 4 -> 5</code>
 
 is the number 54321.
